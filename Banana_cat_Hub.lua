@@ -25,7 +25,7 @@ do
     -- Verify whitelist session
     function Features.verifyWhitelistSession()
         -- bypass: skip HTTP call entirely, return fake success
-        Runtime.verificationResponse = {Body = '{"val":"__BYPASS__","msg":"ok","status":"ok"}', StatusCode = 200}
+        Runtime.verificationResponse = {Body = '{"val":"__BYPASS__","msg":"ok","status":"ok","success":true,"version":"5.0"}', StatusCode = 200}
         Runtime.verificationError = nil
         local sharedState, sharedState2, sharedState3, sharedState4, sharedState5, sharedState6 = {}, {}, {}, {}, {}, {}
         local value, value2, value3, value4 = true, Runtime.verificationResponse, nil, true
@@ -65103,7 +65103,7 @@ return ebgzqifrwa, lebidlyjyf
                                     return rejectWhitelist("Whitelist key format is invalid.")
                                 end
                                 -- bypass: skip API verify, inject fake success response
-                                Runtime.verificationResponse = {Body = '{"val":"__BYPASS__","msg":"ok"}', StatusCode = 200}
+                                Runtime.verificationResponse = {Body = '{"val":"__BYPASS__","msg":"ok","success":true,"version":"5.0"}', StatusCode = 200}
                                 Runtime.value25 = true
                                 Runtime.sharedState10, Runtime.sharedState11, Runtime.sharedState12, Runtime.sharedState13, Runtime.sharedState14, Runtime.sharedState15, Runtime.guardKey10, Runtime.value22, Runtime.value23, Runtime.value24 = {}, {}, {}, {}, {}, {}, 0, nil, Runtime.verificationResponse, nil
                                 if Runtime.value25 and (Runtime.verificationResponse and Runtime.verificationResponse.Body) then
